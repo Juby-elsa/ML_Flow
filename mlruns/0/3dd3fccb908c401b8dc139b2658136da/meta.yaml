@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/jubye/OneDrive/Documents/Course/PEP/LPU/punjab/MLFlow/MLflow-Basic-Demo/mlruns/0/3dd3fccb908c401b8dc139b2658136da/artifacts
+end_time: 1772012159429
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3dd3fccb908c401b8dc139b2658136da
+run_name: RandomForestClassifier
+run_uuid: 3dd3fccb908c401b8dc139b2658136da
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772012153455
+status: 3
+tags: []
+user_id: jubye

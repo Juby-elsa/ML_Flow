@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/jubye/OneDrive/Documents/Course/PEP/LPU/punjab/MLFlow/MLflow-Basic-Demo/mlruns/0/bfa41da3bd1546c3848e5d174d415214/artifacts
+end_time: 1772012164708
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bfa41da3bd1546c3848e5d174d415214
+run_name: DecisionTreeClassifier
+run_uuid: bfa41da3bd1546c3848e5d174d415214
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772012159463
+status: 3
+tags: []
+user_id: jubye

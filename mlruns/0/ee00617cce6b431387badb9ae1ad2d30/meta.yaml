@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/jubye/OneDrive/Documents/Course/PEP/LPU/punjab/MLFlow/MLflow-Basic-Demo/mlruns/0/ee00617cce6b431387badb9ae1ad2d30/artifacts
+end_time: 1772012170022
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ee00617cce6b431387badb9ae1ad2d30
+run_name: SVC
+run_uuid: ee00617cce6b431387badb9ae1ad2d30
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772012164740
+status: 3
+tags: []
+user_id: jubye

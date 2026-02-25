@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/jubye/OneDrive/Documents/Course/PEP/LPU/punjab/MLFlow/MLflow-Basic-Demo/mlruns/0/a393c76fd94d476f8462cdc9f2e02077/artifacts
+end_time: 1772012052470
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a393c76fd94d476f8462cdc9f2e02077
+run_name: LinearRegression
+run_uuid: a393c76fd94d476f8462cdc9f2e02077
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772012045089
+status: 4
+tags: []
+user_id: jubye

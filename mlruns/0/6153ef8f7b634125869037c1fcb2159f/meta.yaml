@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/jubye/OneDrive/Documents/Course/PEP/LPU/punjab/MLFlow/MLflow-Basic-Demo/mlruns/0/6153ef8f7b634125869037c1fcb2159f/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6153ef8f7b634125869037c1fcb2159f
+run_name: worried-swan-314
+run_uuid: 6153ef8f7b634125869037c1fcb2159f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772001227612
+status: 1
+tags: []
+user_id: jubye
